@@ -1,0 +1,14 @@
+## How to Install
+* Install Aspose.Words.dll in GAC on the CRM server.  
+** Open Visual studio command Prompt as administrator and browse to the location of Aspose.words.dll.  
+![image:1335804](http://download-codeplex.sec.s-msft.com/Download?ProjectName=asposenetcrm&DownloadId=1334962)  
+** Write the following command to install the library in GAC. "gacutil -i aspose.words.dll".  
+![image:1335810](http://download-codeplex.sec.s-msft.com/Download?ProjectName=asposenetcrm&DownloadId=1334962)  
+* Download the Solution File.  
+* Open CRM and go to Import Solution.  
+![image:1335779](http://download-codeplex.sec.s-msft.com/Download?ProjectName=asposenetcrm&DownloadId=1334962)  
+* Click Browse and select the downloaded solution file and click next.  
+![image:1335782](http://download-codeplex.sec.s-msft.com/Download?ProjectName=asposenetcrm&DownloadId=1334962)  
+* Click Next and wait for the solution to import.  
+* Click close when the solution is imported successfully.  
+![image:1335788](http://download-codeplex.sec.s-msft.com/Download?ProjectName=asposenetcrm&DownloadId=1334962)  
