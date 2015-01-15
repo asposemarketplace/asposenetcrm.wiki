@@ -8,7 +8,9 @@ Major features of this Addon are:
 * Provide functionality to attach the generated document with letter
 * Provide functionality to attach the generated document with email
 * Provide functionality to send the email.
+
 ![image:1334962](http://download-codeplex.sec.s-msft.com/Download?ProjectName=asposenetcrm&DownloadId=1334962)  
+
 #### Microsoft Dynamics CRM 2011
 * [[How to Install|How to Install Aspose .NET AutoMerge CRM 2011]]
 * [[How to Uninstall|How to Uninstall Aspose .NET AutoMerge CRM 2011]]
