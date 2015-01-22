@@ -26,7 +26,7 @@ Major features of this Addon are:
 * [[How to Uninstall|How to Uninstall Aspose .NET AutoMerge CRM 2015]]
 * [[How to Apply License|How to Apply License Aspose .NET AutoMerge CRM 2015]]
 * [[Create Template and Upload|Create Template and Upload Aspose .NET AutoMerge CRM 2015]]
-* [[How to Configure Workflow|How to Configure Workflow Aspose .NET AutoMerge CRM 2015]]
+* [[How to Configure Workflow|How to Configure Workflow Aspose .NET AutoMerge CRM 2011]]
 * [[Execute Workflow and output|Execute Workflow and output Aspose .NET AutoMerge CRM 2011]]
 * [[How to Configure Dialog|How to Configure Dialog Aspose .NET AutoMerge CRM 2011]]
 * [[Execute Dialog and output|Execute Dialog and output Aspose .NET AutoMerge CRM 2011]]
