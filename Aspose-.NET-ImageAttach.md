@@ -51,8 +51,8 @@ Use the Aspose Configuration Entity to configure your Aspose .NET ImageAttach. T
 
 ![image:1430039](http://download-codeplex.sec.s-msft.com/Download?ProjectName=asposenetcrm&DownloadId=1430039)
  
-
-
+## Video
+Please check [[this video|http://youtu.be/k_QVup-N3c8]] to see it in action.
 
 
 
