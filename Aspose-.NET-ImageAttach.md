@@ -6,7 +6,7 @@ Major features of this add-on are:
 * Allow functionality to upload multiple images on the entity.
 * Remove/Replace the images anytime.
 
-![image:1429913](http://download-codeplex.sec.s-msft.com/Download?ProjectName=asposenetcrm&DownloadId=1429913)
+![image:1430593](http://download-codeplex.sec.s-msft.com/Download?ProjectName=asposenetcrm&DownloadId=1430593)
   
 ## Downloading Aspose .NET ImageAttach
 The addon is provided in the form of a solution. You can download the latest solution from:
@@ -49,7 +49,7 @@ Use the Aspose Configuration Entity to configure your Aspose .NET ImageAttach. T
 * Save and Publish Customization.
 * Open the Entity and use the web resource to Upload/Replace/Remove Image.
 
-![image:1430039](http://download-codeplex.sec.s-msft.com/Download?ProjectName=asposenetcrm&DownloadId=1430039)
+![image:1430553](http://download-codeplex.sec.s-msft.com/Download?ProjectName=asposenetcrm&DownloadId=1430553)
  
 ## Video
 Please check [[this video|http://youtu.be/k_QVup-N3c8]] to see it in action.
