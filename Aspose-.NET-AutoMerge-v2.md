@@ -22,7 +22,7 @@ This Add-on is provided in form of a solution. Easily download and install the s
 You can download the latest solution for Microsoft Dynamics CRM 2013 at:
 * Download from [[CodePlex|https://asposenetcrm.codeplex.com/releases/view/612027]].
 * Download from [[GitHub|https://github.com/asposemarketplace/asposenetcrm/releases/tag/AutoMerge-2.0.0.2013]].
-* Download from [[BitBucket|https://github.com/asposemarketplace/asposenetcrm/releases/tag/AutoMerge-2.0.0.2013]].
+* Download from [[BitBucket|https://bitbucket.org/asposemarketplace/aspose-.net-for-dynamics-crm/downloads/Aspose .NET AutoMerge (2.0.0.2013).zip]].
 * Download from [[SourceForge|http://sourceforge.net/projects/asposenetcrm/files/Aspose .NET AutoMerge/Aspose .NET AutoMerge %282.0.0.2013%29.zip/download]].
 * Download from [[Code.MSDN|https://code.msdn.microsoft.com/Aspose-NET-AutoMerge-v2-9b2c3d62]].
 
